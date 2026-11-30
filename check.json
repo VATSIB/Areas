@@ -1,9 +1,9 @@
 {
-    "latest_version": "0.1",
+    "latest_version": "0.2",
 
     "update": {
-        "available": true,
-        "mandatory": true,
+        "available": false,
+        "mandatory": false,
         "deadline": "2026-08-01"
     },
 
