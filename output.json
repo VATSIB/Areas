@@ -1,8 +1,8 @@
 {
     "notice_info": {
-        "valid_wef": "2026-11-30T17:58:39Z",
-        "valid_til": "2026-11-30T18:58:39Z",
-        "released_on": "2026-11-30T17:58:39Z"
+        "valid_wef": "2026-11-30T22:07:17Z",
+        "valid_til": "2026-11-30T23:07:17Z",
+        "released_on": "2026-11-30T22:07:17Z"
     },
     "areas": [
         {
@@ -53,7 +53,7 @@
         {
             "name": "UNR1132",
             "minimum_fl": 0,
-            "maximum_fl": 29,
+            "maximum_fl": 62,
             "start_datetime": "2026-12-01T02:00:00Z",
             "end_datetime": "2026-12-01T08:00:00Z",
             "remark": "MAMSL",
@@ -211,15 +211,6 @@
             "end_datetime": "2026-12-01T19:00:00Z",
             "remark": "MAGL",
             "active_date": "2026-12-01"
-        },
-        {
-            "name": "UNR1143",
-            "minimum_fl": 0,
-            "maximum_fl": 18,
-            "start_datetime": "2026-11-30T00:00:00Z",
-            "end_datetime": "2026-11-30T22:00:00Z",
-            "remark": "MAMSL",
-            "active_date": "2026-11-30"
         },
         {
             "name": "UNR1143",
