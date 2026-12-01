@@ -2,8 +2,8 @@
     "latest_version": "0.2",
 
     "update": {
-        "available": false,
-        "mandatory": false,
+        "available": true,
+        "mandatory": true,
         "deadline": "2026-12-02"
     },
 
