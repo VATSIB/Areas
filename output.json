@@ -1,8 +1,8 @@
 {
     "notice_info": {
-        "valid_wef": "2026-12-04T20:29:26Z",
-        "valid_til": "2026-12-04T21:29:26Z",
-        "released_on": "2026-12-04T20:29:26Z"
+        "valid_wef": "2026-12-05T02:47:45Z",
+        "valid_til": "2026-12-05T03:47:45Z",
+        "released_on": "2026-12-05T02:47:45Z"
     },
     "areas": [
         {
@@ -22,15 +22,6 @@
             "end_datetime": "2026-12-05T16:50:00Z",
             "remark": "FL",
             "active_date": "2026-12-05"
-        },
-        {
-            "name": "UNR1114",
-            "minimum_fl": 0,
-            "maximum_fl": 170,
-            "start_datetime": "2026-12-04T00:00:00Z",
-            "end_datetime": "2026-12-04T23:59:00Z",
-            "remark": "FL",
-            "active_date": "2026-12-04"
         },
         {
             "name": "UNR1115",
@@ -132,15 +123,6 @@
             "active_date": "2026-12-05"
         },
         {
-            "name": "UNR1228",
-            "minimum_fl": 230,
-            "maximum_fl": 557,
-            "start_datetime": "2026-12-04T00:00:00Z",
-            "end_datetime": "2026-12-04T23:59:00Z",
-            "remark": "FL, MAMSL",
-            "active_date": "2026-12-04"
-        },
-        {
             "name": "UNR1229",
             "minimum_fl": 0,
             "maximum_fl": 70,
@@ -177,60 +159,6 @@
             "active_date": "2026-12-05"
         },
         {
-            "name": "UNR2076",
-            "minimum_fl": 0,
-            "maximum_fl": 170,
-            "start_datetime": "2026-12-04T00:00:00Z",
-            "end_datetime": "2026-12-04T23:59:00Z",
-            "remark": "FL",
-            "active_date": "2026-12-04"
-        },
-        {
-            "name": "UNR2077",
-            "minimum_fl": 0,
-            "maximum_fl": 170,
-            "start_datetime": "2026-12-04T00:00:00Z",
-            "end_datetime": "2026-12-04T23:59:00Z",
-            "remark": "FL",
-            "active_date": "2026-12-04"
-        },
-        {
-            "name": "UNR2078",
-            "minimum_fl": 0,
-            "maximum_fl": 110,
-            "start_datetime": "2026-12-04T00:00:00Z",
-            "end_datetime": "2026-12-04T23:59:00Z",
-            "remark": "FL",
-            "active_date": "2026-12-04"
-        },
-        {
-            "name": "UNR2079",
-            "minimum_fl": 0,
-            "maximum_fl": 110,
-            "start_datetime": "2026-12-04T00:00:00Z",
-            "end_datetime": "2026-12-04T23:59:00Z",
-            "remark": "FL",
-            "active_date": "2026-12-04"
-        },
-        {
-            "name": "UNR2081",
-            "minimum_fl": 110,
-            "maximum_fl": 610,
-            "start_datetime": "2026-12-04T00:00:00Z",
-            "end_datetime": "2026-12-04T23:59:00Z",
-            "remark": "FL",
-            "active_date": "2026-12-04"
-        },
-        {
-            "name": "UNR2082",
-            "minimum_fl": 450,
-            "maximum_fl": 610,
-            "start_datetime": "2026-12-04T00:00:00Z",
-            "end_datetime": "2026-12-04T23:59:00Z",
-            "remark": "FL",
-            "active_date": "2026-12-04"
-        },
-        {
             "name": "UNR1136",
             "minimum_fl": 0,
             "maximum_fl": 259,
@@ -240,13 +168,13 @@
             "active_date": "2026-12-05"
         },
         {
-            "name": "UNR1143",
+            "name": "UNR1136",
             "minimum_fl": 0,
-            "maximum_fl": 18,
-            "start_datetime": "2026-12-04T00:00:00Z",
-            "end_datetime": "2026-12-04T22:00:00Z",
-            "remark": "MAMSL",
-            "active_date": "2026-12-04"
+            "maximum_fl": 259,
+            "start_datetime": "2026-12-06T01:00:00Z",
+            "end_datetime": "2026-12-06T19:00:00Z",
+            "remark": "MAGL",
+            "active_date": "2026-12-06"
         },
         {
             "name": "UNR1143",
@@ -256,6 +184,15 @@
             "end_datetime": "2026-12-05T22:00:00Z",
             "remark": "MAMSL",
             "active_date": "2026-12-05"
+        },
+        {
+            "name": "UNR1143",
+            "minimum_fl": 0,
+            "maximum_fl": 18,
+            "start_datetime": "2026-12-06T00:00:00Z",
+            "end_datetime": "2026-12-06T22:00:00Z",
+            "remark": "MAMSL",
+            "active_date": "2026-12-06"
         },
         {
             "name": "UNR1192",
@@ -276,6 +213,15 @@
             "active_date": "2026-12-05"
         },
         {
+            "name": "UNR1193",
+            "minimum_fl": 0,
+            "maximum_fl": 216,
+            "start_datetime": "2026-12-06T02:00:00Z",
+            "end_datetime": "2026-12-06T20:00:00Z",
+            "remark": "MAMSL",
+            "active_date": "2026-12-06"
+        },
+        {
             "name": "UNR1196",
             "minimum_fl": 3,
             "maximum_fl": 593,
@@ -283,6 +229,15 @@
             "end_datetime": "2026-12-05T11:30:00Z",
             "remark": "MAGL",
             "active_date": "2026-12-05"
+        },
+        {
+            "name": "UNR1196",
+            "minimum_fl": 3,
+            "maximum_fl": 593,
+            "start_datetime": "2026-12-06T03:00:00Z",
+            "end_datetime": "2026-12-06T11:30:00Z",
+            "remark": "MAGL",
+            "active_date": "2026-12-06"
         },
         {
             "name": "UNR1197",
@@ -294,21 +249,21 @@
             "active_date": "2026-12-05"
         },
         {
+            "name": "UNR1197",
+            "minimum_fl": 32,
+            "maximum_fl": 364,
+            "start_datetime": "2026-12-06T03:00:00Z",
+            "end_datetime": "2026-12-06T13:00:00Z",
+            "remark": "MAGL",
+            "active_date": "2026-12-06"
+        },
+        {
             "name": "UNR1280",
             "minimum_fl": 0,
             "maximum_fl": 170,
             "start_datetime": "2026-12-05T04:00:00Z",
             "end_datetime": "2026-12-05T15:00:00Z",
             "remark": "FL",
-            "active_date": "2026-12-05"
-        },
-        {
-            "name": "UNR1990",
-            "minimum_fl": 0,
-            "maximum_fl": 9,
-            "start_datetime": "2026-12-05T02:00:00Z",
-            "end_datetime": "2026-12-05T18:00:00Z",
-            "remark": "MAGL",
             "active_date": "2026-12-05"
         }
     ]
