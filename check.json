@@ -1,10 +1,10 @@
 {
-    "latest_version": "0.2",
+    "latest_version": "0.2.1",
 
     "update": {
         "available": true,
-        "mandatory": true,
-        "deadline": "2026-12-02"
+        "mandatory": false,
+        "deadline": "2026-12-31"
     },
 
     "messages": {
